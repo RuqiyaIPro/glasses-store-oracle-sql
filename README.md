@@ -7,7 +7,7 @@ A simple relational database group project built using **Oracle SQL** to manage 
 This was a team project, and I was responsible for the **Customers** part, including creating the `Customers` table, adding sample customer data, and writing queries to view and update customer records.
 
 ## Technologies Used
-* Oracle SQL
+* Oracle APEX (SQL Workshop)
 * SQL
 
 ## Files
