@@ -1,4 +1,3 @@
-# RuqiyalPro
 # Glasses Store Database
 
 A simple relational database group project built using **Oracle SQL** to manage a glasses store (products, customers, and orders).
